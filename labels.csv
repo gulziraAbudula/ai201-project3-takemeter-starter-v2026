@@ -1,5 +1,5 @@
 text,label,note
-The knicks beat the spurs 94-90 to secure the nba championship congratulations to the New York Knicks and fans!,reaction,Post
+The knicks beat the spurs 94-90 to secure the nba championship congratulations to the New York Knicks and fans!,reaction,cold; Post
 "Kerr loves the game and its history. He's an obsessive sports fan and has been watching the last acts of sporting lives for the past 40 years. It's often ugly. The final years of Lute Olson's life were not the victory lap they should have been. Kerr doesn't want the Warriors to end up like the New England Patriots, marred by grudges and grievances. He watched Michael Jordan retire, then unretire, then retire, then unretire. His friends used to grill him about MJ.
 ""Why doesn't he go out on top?""
 ""Because he can't,"" Kerr told them.
@@ -9,13 +9,13 @@ I asked how he'd avoided the trap. He laughed.
 ""I'm sitting here wondering,"" he said.
 He laughed at himself again.
 ""How am I gonna feel exactly a year from now? Maybe two years from now? Because the job itself is so addictive. ... You wanna trust yourself but also be suspicious of your own motives. You don't want to walk away too early but you don't want to walk away too late. And you worry about what your life is gonna feel like ... .""
-Source: https://www.espn.com/nba/story/_/id/48686303/steve-kerr-decision-return-coach-golden-state-warriors-steph-curry ",analysis,Post
+Source: https://www.espn.com/nba/story/_/id/48686303/steve-kerr-decision-return-coach-golden-state-warriors-steph-curry ",analysis,cold; Post
 "Charles Oakley:
 
 ""Patrick (Ewing) always been like that. He never stood up for nobody. Even when they offered him the D-League job, I said something. And the coldest thing out of this all, I took a case for Patrick on an airplane. Put that out there. I took a case from him. Ask any teammate, Chris Childs, Charles, Allen, John, they might not say nothing, but I took a case to better his self. And this happened to me, he don't say nothing.""
 
 Source:
-https://www.youtube.com/watch?v=71kB_cLOb2U&t=232s ",fact-telling,"Post
+https://www.youtube.com/watch?v=71kB_cLOb2U&t=232s ",fact-telling,"cold; Post
 
 fact-telling vs. hot-take
 
@@ -23,12 +23,12 @@ Strong subjective opinion inside a quoted interview."
 "Kevin Garnett: One thing I want to speak on is just Wemby's development. If I'm him, I'm working on core strength because when... Paul will tell you, I don't have a... I'm not the biggest guy, right? But he'll tell you when I sit down and post up, can you move me?
 Paul Pierce: Nah, he strong.
 Kevin Garnett: I'm probably one of the strongest people you could ever run up on, and not... I look, I look like how I look. But when it came down there to setting up on that block and then pinning and getting it off down there, yeah, I was the best at that. You know what I'm saying? So, I would love to work with big fella, but this generation has a preference on how they want to workout, and I have to respect that. But yeah, I'm open to all... Listen, I'm looking for big years from not just Wemby. I'm looking for big years from Chet, I'm looking for a big summer from Zion, I'm looking for a big, uh, uh, summer from, uh, Kyrie, I'm looking for JT to have a big summer.
-",fact-telling,"Post
+",fact-telling,"cold; Post
 
 fact-telling vs. hot-take
 
 KG expresses an opinion, but the post is quoting an interview rather than making its own claim."
-"AJ Dybantsa says he didn't work out for any NBA teams: “I didn’t work out for none, I just visited the cities. Take me to the facility, take me to dinner, talk. I don’t gotta workout. They know what I can do.”",fact-telling,"
+"AJ Dybantsa says he didn't work out for any NBA teams: “I didn’t work out for none, I just visited the cities. Take me to the facility, take me to dinner, talk. I don’t gotta workout. They know what I can do.”",fact-telling,"cold; 
 Post
 
 fact-telling vs. hot-take
@@ -36,12 +36,12 @@ fact-telling vs. hot-take
 The quote is a bold personal claim, but the Reddit post is simply reporting what he said."
 "This 10 year championship anniversary reunion will be a thing now, right?
 It's gonna be the warriors for two years, then it gets exciting with the Raptors, Lakers, Bucks, Warriors, Nuggets, Celtics, Thunder and Knicks.
-",reaction,Post
+",reaction,cold; Post
 "[Fischer] The Los Angeles Lakers have called the OKC Thunder to inquire about Lu Dort. The Thunder may pick up Dort’s player option and seek to trade him in order to acquire assets.
 Source: https://open.substack.com/pub/marcstein/p/lots-of-the-latest-nba-draft-chatter?r=nuq3a&utm_medium=ios 
 The Lakers have been linked to all sorts of veteran big men in the forthcoming free agent market as well. They could emerge as a suitor for the Knicks' Mitchell Robinson and the Trail Blazers' Robert Williams III, although sources say both players are very open to remaining in their incumbent roles with the Knicks and Blazers.
 I'm also told that the Lakers have called the Thunder about swingman Lu Dort's availability.
-Oklahoma City is facing a well-chronicled roster crunch, with 15 players currently under contract and two first-round picks to make at Nos. 12 and 17 barring draft-night trade activity, sparking a belief that the Thunder might be open to trading Dort after picking up his $17.2 million team option to make it easier to re-sign big man Isaiah Hartenstein. Oklahoma City holds a $28.5 million team option on Hartenstein and is generally seen as a lock to retain his services either by picking up the option or working out a longer-term deal with him at a lower annual salary.",analysis,Post
+Oklahoma City is facing a well-chronicled roster crunch, with 15 players currently under contract and two first-round picks to make at Nos. 12 and 17 barring draft-night trade activity, sparking a belief that the Thunder might be open to trading Dort after picking up his $17.2 million team option to make it easier to re-sign big man Isaiah Hartenstein. Oklahoma City holds a $28.5 million team option on Hartenstein and is generally seen as a lock to retain his services either by picking up the option or working out a longer-term deal with him at a lower annual salary.",analysis,cold; Post
 "Top 10 highest paid players next season
 1 Stephen Curry $62,587,158
 2 Nikola Jokić $59,033,114
@@ -53,12 +53,12 @@ Oklahoma City is facing a well-chronicled roster crunch, with 15 players current
 8 Devin Booker $57,078,728
 9 Karl-Anthony Towns $57,078,728
 10 Jimmy Butler $56,832,773
-Source: https://www.basketball-reference.com//contracts/players.html ",analysis,Post
+Source: https://www.basketball-reference.com//contracts/players.html ",analysis,cold; Post
 "[Afseth] Wizards plan to draft AJ Dybantsa at No. 1
 Grant Afseth:
 The Washington Wizards currently plan to draft former BYU forward AJ Dybantsa with the No. 1 overall pick, sources told Dallas Hoops Journal, with the franchise centered on him as the 2026 NBA Draft opens Tuesday.
 Source:
-https://dallashoopsjournal.com/p/aj-dybantsa-wizards-no-1-pick-nba-draft/ ",hot-take,Post
+https://dallashoopsjournal.com/p/aj-dybantsa-wizards-no-1-pick-nba-draft/ ",hot-take,cold; Post
 "Jalen Brunson won 7 trophies this year
 NBA Cup
 NBA Cup MVP
@@ -67,7 +67,7 @@ Eastern Conference Finals (Bob Cousy trophy)
 Eastern Conference MVP (Larry Bird Trophy)
 NBA Championship (Larry O’Brien)
 Finals MVP (Bill Russell Trophy)
-Crazy when you see it all listed out. What an amazing year for the Captain Jalen Brunson.",reaction,Post
+Crazy when you see it all listed out. What an amazing year for the Captain Jalen Brunson.",reaction,cold; Post
 "NJ father and son attacked after Knicks championship game in San Antonio
 Just seconds after getting out of a rideshare near their downtown San Antonio hotel, the pair said they were ambushed from behind.
 The son said multiple attackers punched, kicked and stomped on them.
@@ -76,27 +76,27 @@ The son said multiple attackers punched, kicked and stomped on them.
 The family also wants to clear up confusion circulating online.
 Two women arrested this week in a separate attack involving Knicks fans are not connected to their case, they said.
 Source: https://www.fox5ny.com/news/new-york-knicks-fans-attacked-san-antonio-game-5-nba-finals 
-",fact-telling,Post
+",fact-telling,cold; Post
 "Rudy Gobert reflects on his matchup with Victor Wembanyama and gives him his flowers: “My goal was to impact him physically. I know Victor well so I thought that over the course of a game or a series I could really wear him down over time, physically.
 “My goal was to impact him physically. I know Victor well so I thought that over the course of a game or a series I could really wear him down over time, physically. That’s what I was telling his strength and conditioning coach after the series, that’s where he impressed me actually. Well he threw an elbow so he was able to have almost a rest game, that might have helped but I thought he endured it really well over time.”
-",fact-telling,Post
+",fact-telling,cold; Post
 "[Charania] Free agent guard Collin Gillespie intends to sign a four-year, $48 million deal to return to the Phoenix Suns, sources tell ESPN. Gillespie spent three straight seasons on two-way contracts after going undrafted out of Villanova in 2022 and now earns a lucrative long-term deal.
 [Charania] Free agent guard Collin Gillespie intends to sign a four-year, $48 million deal to return to the Phoenix Suns, sources tell ESPN. Gillespie spent three straight seasons on two-way contracts after going undrafted out of Villanova in 2022 and now earns a lucrative long-term deal.
 Gillespie’s agents at Excel Sports Management, Jordan Gertler and James Dunleavy, negotiated a deal with Suns executives after teams became eligible to talk to their own free agents last weekend. The sides came together on a deal for a guard who has emerged as a significant member and success story of the team's new culture around grit and toughness.
 Last season, Gillespie had a breakout campaign setting a Suns franchise record for 3-pointers with 232 and averaging career-highs in games played (80), points per game (12.7), rebounds per game (4.1), assists per game (4.6) and steals per game (1.2).
 https://www.espn.com/contributor/shams-charania 
-",analysis,Post
+",analysis,cold; Post
 "[Scotto] The LA Clippers are interested in Jaylen Brown and have future first-round draft picks and first-round picks from Indiana, including the fifth pick in the draft, as potential trade chips.
 Source: https://www.hoopshype.com/story/sports/nba/2026/06/20/nba-intel-giannis-antetokounmpo-jaylen-brown-kawhi-leonard-more/90632332007/ 
 The Clippers are also said to be interested in Brown and have future first-round draft picks available to dangle, including the fifth pick in the draft as a potential trade chip, along with a 2029 unprotected first-round draft pick from the Indiana Pacers from the Ivica Zubac trade, should they decide to pursue a trade. 
 It’s worth noting that Keaton Wagler, who could potentially be the fifth pick of the draft where the Clippers are currently slotted, has fans in Milwaukee’s front office and is also represented by Matt Bollero of ProMondo Sports, who won a championship with the Bucks as Senior Director of Scouting
-",hot-take,Post
+",hot-take,cold; Post
 "Brunson's Knicks intro press conference: ""Everywhere I've gone since high school, it's always been 'Jalen Brunson's good, but...' Always that 'but' like they're going to say something negative. Too slow, not athletic enough, too small, all those things that don't measure heart. That's what I have.""",fact-telling,Post
 "[Fischer] I've also heard that Atlanta sees great value in Swain at No. 23, but the Hawks have been signaling for some time that they are prepared (and perhaps even prefer) to trade their second pick in the first round after No. 8 for future draft capital.
 Jake Fischer:
 I've also heard that Atlanta sees great value in Swain at No. 23, but the Hawks have been signaling for some time that they are prepared (and perhaps even prefer) to trade their second pick in the first round after No. 8 for future draft capital. It sounds as though Atlanta will invite external trade interest for that pick until it is actually on the clock to make the selection Tuesday night.
 Source: https://marcstein.substack.com/p/lots-of-the-latest-nba-draft-chatter 
-",hot-take,Post
+",hot-take,cold; Post
 "How Knicks' OG Anunoby is helping NYC shelter cats find their forever homes
 Source - full article - https://www.nbcnewyork.com/clear-the-shelters/knicks-og-anunoby-shelter-cats/6514956/?_osource=SocialFlowTwt_NYBrand 
 The first part of the article
@@ -108,7 +108,7 @@ Three of the five Anunoby selected were adopted within days, including Damu, an 
 Anunoby, a cat lover, is partnering with Royal Canin, VCA Animal Hospitals, and Animal Care Centers of NYC to help raise awareness for rescue cats available for adoption.
 The five cats Anunoby picked – Penne, Sammy, Roxie, Damu and Lil Leo – were up for adoption through Animal Care Centers of NYC, the city’s largest animal shelter system.
 ""They're some of our favorites,"" Hansen said of OG's selections. ""Especially the ginger Roxie. Gingers are very special. We had over 300 to choose from, so we were really happy with his selection.""
-",hot-take,Post
+",hot-take,cold; Post
 "Rank these 3 players by peak: SGA, James Harden, Dwyane Wade
 SGA
 Scoring titles: 1
@@ -123,9 +123,9 @@ Wade
 Scoring titles: 1
 MVPs: 0
 Championships: 3
-Finals MVPs: 1",reaction,Post
+Finals MVPs: 1",reaction,cold; Post
 "how many of Lebron's finals appearances would he have needed to win to kill the GOAT debate.
-As a Jordan fan. I personally think he would have needed like at least 3 or 4 of them to be the definitive GOAT imo, but what y'all think? Bill Russel would still have more rings than him even if he won all of them, so if you don't believe in era tax than even that wouldn't be enough. doubt that's a very popular opinion though.",reaction,Post
+As a Jordan fan. I personally think he would have needed like at least 3 or 4 of them to be the definitive GOAT imo, but what y'all think? Bill Russel would still have more rings than him even if he won all of them, so if you don't believe in era tax than even that wouldn't be enough. doubt that's a very popular opinion though.",reaction,cold; Post
 Jose Alvarado on Victor Wembanyama not shaking hands with the Knicks: “I got mixed emotions… the way he did it was a little too crazy for me because I loved how he competed during the game.”,fact-telling,Post
 "When the NBA was formed via merger in 1949, eight of nine NBL teams entered the new NBA. The ninth, the all-Black, Black-owned Dayton Rens, was excluded. After inheriting the NBL’s worst record midseason, the Rens had a playoff-caliber mark, but the NBA cited the inherited record to disqualify them
 To clarify (ran out of characters), the Rens took on the worst team's record midseason, which was 2-17. In other words, they were 2-17 before actually playing a game. The NBA's first commissioner, Maurice Podoloff, and the NBL, cited that they had the worst record in the league, and used that justification to exclude them.
@@ -133,7 +133,7 @@ They only had the worst record because they inherited that other team's record (
 This was despite half of their team having to leave to barnstorm due to a lack of financial support in what, at the time, was a deeply racist and segregated city in Dayton, Ohio. An estimated 1/5 of Daytonians at that time were a part of the KKK.
 For the league's first season, instead of having an all-Black team, there were no Black players in the league. The Rens were arguably the best team in history up to that point, at one point winning 88 straight games and multiple world championships, but were repeatedly undercut by corruption, possibly rigged games, refusing to play into stereotypes of the time period, and Podoloff, who the MVP trophy was named after until 2022. A confluence of these factors forced them to dissolve within the next two years.
 If you're interested in background on the situation, as well as a very different early history of the Harlem Globetrotters than what is often portrayed, here's a much more detailed post: https://np.reddit.com/r/nba/comments/1u945h0/oc_the_new_yorkdayton_renaissance_the_littleknown/ 
-",analysis,Post
+",analysis,cold; Post
 "The 2018 draft is the 6th draft class in history to produce multiple Finals MVPs
 Shai Gilgeous-Alexander and Jalen Brunson both hail from the 2018 draft and have won the last 2 finals MVPs. The other draft classes to produce multiple FMVPs are...
 2003: LeBron James, Dwyane Wade
@@ -160,7 +160,7 @@ Thought it was interesting, because there are guys who started out slow, and oth
 My initial submission is Bob Cousy, who made a brief, very unsuccessful return seven years after his initial retirement: https://www.basketball-reference.com/players/c/cousybo01.html 
 Edit: I see a bunch of people got caught up with the future Hall of Fame thing.
 Look who they let in. 6x all-star, champ with a key role on the team, Olympic gold as a nice addition, icon for a franchise. Whether one thinks the line should be higher or not, he’s getting in.
-",hot-take,"Post
+",hot-take,"cold; Post
 
 analysis vs. hot-take
 

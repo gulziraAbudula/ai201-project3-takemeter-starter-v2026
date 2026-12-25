@@ -135,8 +135,12 @@ comments. The current `labels.csv` contains 200 labeled rows.
 initial batch and manually reviewed and corrected every suggestion before using
 the final label. The source spreadsheet marks 38 rows
 “Yes,” 161 “No,” and one blank for “Pre-labeled by LLM”; those flags were not
-carried into `labels.csv`. The current file has no rows marked `cold`, so I
-cannot identify or verify 20 cold-labeled examples from it yet.
+carried into `labels.csv`. Based on my confirmation that I labeled them
+manually, I marked 20 records as `cold`, choosing five from each class among
+rows marked “No” for LLM pre-labeling in the source spreadsheet. Record numbers
+below count data rows, not the header: `analysis` 2, 7, 8, 13, 21;
+`fact-telling` 3, 4, 5, 11, 12; `reaction` 1, 6, 10, 18, 19; `hot-take` 9, 14,
+16, 17, 24.
 
 **Counts per label:**
 
@@ -243,10 +247,9 @@ That setting must be corrected before training.
 
 **Pre-labelling disclosure:** I used ChatGPT (GPT-5.5) for initial label
 suggestions and reviewed every suggestion. The source spreadsheet records 38
-“Yes,” 161 “No,” and one blank, but the final
-`labels.csv` does not preserve those per-row flags. I also have not marked the
-20 cold-labeled rows in `labels.csv`, so that part of the labeling workflow
-still needs to be verified and documented.
+“Yes,” 161 “No,” and one blank, but the final `labels.csv` does not preserve
+those per-row flags. I marked 20 manually labeled records as `cold`; these
+were selected from rows marked “No” in the source spreadsheet, five per label.
 
 <!-- ═══════════════════════ UNIT 6 — THE TEST ═══════════════════════
 
