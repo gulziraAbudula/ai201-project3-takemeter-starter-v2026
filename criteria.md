@@ -53,11 +53,9 @@ whether you hit them:
 
 ## 1.
 
-<!-- Your criterion. It must name a number. -->
+Test accuracy is at least **0.60 in each of the three runs**.
 
-
-
-**Why this target:**
+**Why this target:** The largest class, `fact-telling`, has 65 of 200 posts (32.5%), so always predicting it would score 0.325 accuracy. A 0.60 target is meaningfully above that simple baseline while still leaving room for the four labels' close boundaries.
 
 
 
@@ -65,11 +63,9 @@ whether you hit them:
 
 ## 2.
 
-<!-- Your criterion. -->
+Macro F1 is at least **0.50 in each of the three runs**.
 
-
-
-**Why this target:**
+**Why this target:** The labels range from 43 to 65 examples, so the set is fairly balanced. Macro F1 gives each label equal weight and checks that overall performance is not coming only from the largest class.
 
 
 
@@ -77,11 +73,9 @@ whether you hit them:
 
 ## 3.
 
-<!-- Your criterion. -->
+F1 is at least **0.35 for each label in each of the three runs**.
 
-
-
-**Why this target:**
+**Why this target:** Each class has 43–65 examples, but only about 6–10 examples of each label will land in a test split. That makes per-label F1 jumpy, so this floor is lower than the overall target while still guarding against a label being ignored.
 
 
 
@@ -89,11 +83,9 @@ whether you hit them:
 
 ## 4.
 
-<!-- Your criterion. -->
+The difference between the highest and lowest test accuracy across the three seeds is no more than **0.10**.
 
-
-
-**Why this target:**
+**Why this target:** With about 30 posts in each test split, a few changed predictions can move accuracy noticeably. A spread above ten percentage points would make it hard to trust a result from one seed.
 
 
 
@@ -101,11 +93,9 @@ whether you hit them:
 
 ## 5.
 
-<!-- Your criterion. -->
+In each run, accuracy on the most-confident third of test posts is at least **0.10 higher** than accuracy on the least-confident third.
 
-
-
-**Why this target:**
+**Why this target:** Confidence should help distinguish predictions the model is more likely to get right from its uncertain ones. Each third has about ten posts, so a 0.10 gap is a small but measurable signal rather than expecting confidence to be perfect.
 
 
 
