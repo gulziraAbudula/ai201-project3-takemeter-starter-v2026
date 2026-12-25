@@ -42,7 +42,12 @@
 <!-- Your community, and what your classifier sorts posts into. Three or four
      sentences. -->
 
-
+TakeMeter classifies NBA discussion from r/nba into four categories: analysis,
+fact-telling, reaction, and hot-take. Analysis uses evidence or reasoning to
+interpret information; fact-telling mainly reports or quotes it; reaction
+expresses a feeling or invites discussion; and hot-take presents speculation or
+an unverifiable strong claim. Posts often mix reporting, opinion, and statistics,
+so the label depends on the post's main purpose rather than keywords alone.
 
 ---
 
@@ -54,35 +59,67 @@
      The decision rule is worth a point on its own and it's the thing most
      people leave out. Every taxonomy has a hardest boundary. Name yours. -->
 
-### `label_one`
+### `analysis`
 
-**Definition:**
+**Definition:** Explains or evaluates NBA information using evidence, statistics,
+historical context, or logical reasoning.
 
-**Example 1:**
->
+**Example 1:** “[OC] I analyzed 1.57 million r/NBA comments to find out who this
+sub hates most” — the post explains its dataset and method, then interprets the
+results.
 
-**Example 2:**
->
+**Example 2:** The Lu Dort report adds the Thunder's roster and contract context
+to explain why a trade could make sense, rather than only repeating that the
+Lakers called.
 
-### `label_two`
+### `fact-telling`
 
-**Definition:**
+**Definition:** Primarily reports or quotes information from a source without
+adding significant interpretation or opinion.
 
-**Example 1:**
->
+**Example 1:** Charles Oakley's comments about Patrick Ewing are presented as a
+quoted interview, not as the post author's own claim.
 
-**Example 2:**
->
+**Example 2:** “AJ Dybantsa says he didn't work out for any NBA teams,” followed
+by his quote, reports what he said even though the quote itself is a strong
+personal claim.
+
+### `reaction`
+
+**Definition:** Expresses personal feelings or invites discussion rather than
+primarily reporting facts or analyzing evidence.
+
+**Example 1:** “Jalen Brunson won 7 trophies this year ... What an amazing year
+for the Captain Jalen Brunson.”
+
+**Example 2:** “What’s an NBA opinion that would get you ejected from this
+thread?” invites a discussion rather than making an evidence-based argument.
+
+### `hot-take`
+
+**Definition:** Presents speculation, predictions, rumors, or strong subjective
+claims that cannot yet be verified, even when a source is cited.
+
+**Example 1:** “[Fischer] The Minnesota Timberwolves circled back with the
+Milwaukee Bucks this week on Giannis ... asking for even more now than they
+were at the deadline.” This is a sourced but unconfirmed trade report.
+
+**Example 2:** “What star players would be worse in today's era?” asks for
+counterfactual judgments about how players would perform under different rules.
 
 ### The hardest boundary
 
-**Which two labels:**
+**Which two labels:** `analysis` and `fact-telling`
 
 **The decision rule I used every time:**
 <!-- e.g. "If the post names a specific checkable fact, it's `analysis`, even
      if the tone is heated." -->
 
-
+If the post mainly repeats what happened or what a source said, I use
+`fact-telling`. If it uses evidence or context to interpret why the information
+matters, I use `analysis`. A source citation by itself does not make a post
+analysis, and a quoted opinion is still fact-telling when the post is simply
+reporting the quote.
 
 ---
 
@@ -91,19 +128,29 @@
 <!-- Where you collected from, how you labelled, your counts, and three hard
      cases. -->
 
-**Where the posts came from:**
+**Where the posts came from:** Primarily Reddit's r/nba, including posts and
+comments. The current `labels.csv` contains 200 labeled rows.
 
-**How I labelled them:** <!-- Cold first? Pre-labelled with AI and corrected?
-Say so plainly — the disclosure is required, not penalised. -->
+**How I labelled them:** I used ChatGPT (GPT-5.5) to suggest labels for an
+initial batch and manually reviewed and corrected every suggestion before using
+the final label. The source spreadsheet marks 38 rows
+“Yes,” 161 “No,” and one blank for “Pre-labeled by LLM”; those flags were not
+carried into `labels.csv`. The current file has no rows marked `cold`, so I
+cannot identify or verify 20 cold-labeled examples from it yet.
 
 **Counts per label:**
 
 | Label | Count | Share |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| **Total** |  | 100% |
+| `analysis` | 47 | 23.5% |
+| `fact-telling` | 65 | 32.5% |
+| `reaction` | 45 | 22.5% |
+| `hot-take` | 43 | 21.5% |
+| **Total** | **200** | **100%** |
+
+These counts include one duplicate post (rows 129–130), so the file currently
+has 199 unique post texts. I need to remove the duplicate and collect a
+replacement if I am to keep 200 unique examples.
 
 **Three hard cases**
 
@@ -111,25 +158,32 @@ Say so plainly — the disclosure is required, not penalised. -->
      been, and what you chose. These are worth more than the easy 190. -->
 
 **1.**
-> *The post:*
+> *The post:* “Jalen Brunson won 7 trophies this year ... What an amazing year
+> for the Captain Jalen Brunson.”
 >
-> *Could have been:*
+> *Could have been:* `analysis` or `reaction`
 >
-> *I chose, because:*
+> *I chose, because:* `reaction` — the list supports a celebratory fan response;
+> the post does not interpret the achievements or build an evidence-based
+> argument.
 
 **2.**
-> *The post:*
+> *The post:* A report says the Lakers called the Thunder about Lu Dort, then
+> describes Oklahoma City's roster crunch, player options, and contract context.
 >
-> *Could have been:*
+> *Could have been:* `fact-telling` or `analysis`
 >
-> *I chose, because:*
+> *I chose, because:* `analysis` — the added roster and contract context helps
+> interpret why a trade might make sense, beyond repeating the reported call.
 
 **3.**
-> *The post:*
+> *The post:* “AJ Dybantsa says he didn't work out for any NBA teams,” followed
+> by his statement that teams already know what he can do.
 >
-> *Could have been:*
+> *Could have been:* `fact-telling` or `hot-take`
 >
-> *I chose, because:*
+> *I chose, because:* `fact-telling` — the post reports a quote and does not
+> adopt the speaker's confident claim as the author's own.
 
 ---
 
@@ -137,17 +191,26 @@ Say so plainly — the disclosure is required, not penalised. -->
 
 <!-- Your starting model, your settings, and anything you changed and why. -->
 
-**Base model:**
+**Base model:** The notebook is configured for `distilbert-base-uncased`; I have
+not run training yet.
 
-**Settings:** <!-- epochs, learning rate, batch size, seed -->
+**Settings:** Configured defaults (not yet run): 3 epochs, learning rate
+`2e-5`, batch size 16, maximum length 128, seed 42.
 
-**Anything I changed from the defaults, and why:**
+**Anything I changed from the defaults, and why:** None so far.
 
 **Split sizes:** <!-- train / val / test, and per-label counts in the test
 split. If a label had fewer than about 8 in test, say so — it explains a lot
 of next unit's variance. -->
 
+Not generated yet. The notebook plans a 70/15/15 split (about 140/30/30 rows
+before removing the duplicate); actual per-label counts will be recorded after
+the split is run.
 
+**Before training:** The notebook's current `LABELS` setting lists only
+`analysis`, `hot_take`, and `reaction`. It does not match this four-label
+dataset, which uses `analysis`, `hot-take`, `reaction`, and `fact-telling`.
+That setting must be corrected before training.
 
 ---
 
@@ -162,17 +225,28 @@ of next unit's variance. -->
 
 **Moment 1**
 
-- *What I asked for:*
-- *What came back:*
-- *What I changed:*
+- *What I asked for:* Generate boundary examples for my four labels, including
+  cases from NBA forums beyond r/nba.
+- *What came back:* Examples about quoted opinions versus hot-takes, statistical
+  analysis versus fact-telling, discussion prompts, and counterfactual claims.
+- *What I changed:* I used these to clarify that I should label the post's
+  purpose: simply reporting a quote is fact-telling, while evidence-based
+  interpretation is analysis and unverifiable prediction is a hot-take.
 
 **Moment 2**
 
-- *What I asked for:*
-- *What came back:*
-- *What I changed:*
+- *What I asked for:* Suggest labels for an initial batch of Reddit posts using
+  my four-label taxonomy.
+- *What came back:* Draft labels for posts in that batch.
+- *What I changed:* I manually reviewed and corrected the suggestions; I did
+  not use AI suggestions as final labels without review.
 
-**Pre-labelling disclosure:**
+**Pre-labelling disclosure:** I used ChatGPT (GPT-5.5) for initial label
+suggestions and reviewed every suggestion. The source spreadsheet records 38
+“Yes,” 161 “No,” and one blank, but the final
+`labels.csv` does not preserve those per-row flags. I also have not marked the
+20 cold-labeled rows in `labels.csv`, so that part of the labeling workflow
+still needs to be verified and documented.
 
 <!-- ═══════════════════════ UNIT 6 — THE TEST ═══════════════════════
 
