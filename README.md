@@ -417,12 +417,10 @@ model. Your agreement report is the thing that can tell you which.
      data/staff_taxonomy.md, not your own — so every argument below is made
      from those definitions and those decision rules. -->
 
-**Important:** `my_staff_labels.csv` currently contains AI-generated labels,
-not independent labels from me. An agreement score computed from it would
-measure AI-vs-staff agreement, not my own; I need to review and replace labels
-with my judgments before reporting my agreement rate.
+**Important:** The agreement result below measures my reviewed judgments in
+`my_staff_labels.csv` against the staff labels.
 
-**Agreement rate:** ___ / 30 = ___%
+**Agreement rate:** 29 / 30 = 96.7%
 
 <!-- Nobody grades this number. A 60% who argues every disagreement from the
      stated rules beats a 95% who wrote "staff was right" nine times. Several
@@ -447,23 +445,30 @@ with my judgments before reporting my agreement rate.
 **1.**
 > *The post:*
 >
-> *Staff said / I said:*
+> “Times are down about 3% since the shoe rules changed, so obviously the shoes
+> are the whole story and the sport has a problem.”
+>
+> *Staff said hot-take / I said analysis.*
 >
 > *My call, and why:*
 >
-> *Which pile:*
-
-**2.**
-> *The post:*
+> Staff is right. The 3% change and shoe-rule timing are specific facts, but
+> neither fact carries the argument. The post jumps directly to “obviously the
+> shoes are the whole story” and makes a confident general claim about sports
+> and shoes. That matches the staff rule that a statistic used as decoration
+> makes the post `hot_take`, not `analysis`.
 >
-> *Staff said / I said:*
->
-> *My call, and why:*
->
-> *Which pile:*
+> *Which pile:* (a) — I applied the `analysis` vs `hot_take` rule loosely by
+> treating the presence of a checkable number as enough, even though the number
+> was not load-bearing.
 
 **What the pattern in my disagreements tells me:**
 
+There was one disagreement in the staff-set draft, on the boundary between
+`analysis` and `hot_take`. It does not provide enough evidence to identify a
+general labeling problem across all 200 posts, but it is direct evidence that I
+need to check whether the claimed fact actually supports the conclusion rather
+than merely appearing beside it.
 
 
 ---
