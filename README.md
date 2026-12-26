@@ -268,21 +268,34 @@ were selected from rows marked “No” in the source spreadsheet, five per labe
      prints this table for you. -->
 
 | Measure | Baseline | Trained | Difference |
-|---|---|---|---|
-| Overall accuracy |  |  |  |
-| Macro F1 |  |  |  |
-| F1 — `label_one` |  |  |  |
-| F1 — `label_two` |  |  |  |
+|---|---:|---:|---:|
+| Overall accuracy | 0.300 | 0.400 | +0.100 |
+| Macro F1 | 0.268 | 0.266 | -0.002 |
+| F1 — `analysis` | 0.500 | 0.250 | -0.250 |
+| F1 — `fact-telling` | 0.000 | 0.526 | +0.526 |
+| F1 — `hot-take` | 0.417 | 0.286 | -0.131 |
+| F1 — `reaction` | 0.154 | 0.000 | -0.154 |
+
+Both models were evaluated on the same 30 held-out posts (seed 42).
 
 **What I predicted before I looked:**
 <!-- Milestone 1 asks you to write this BEFORE seeing the trained numbers. A
      prediction made afterwards isn't one. -->
 
+My criteria set targets of at least 0.60 accuracy and 0.50 macro F1. I did not
+record a separate prediction about whether the trained model would beat the
+baseline, so I cannot reconstruct that prediction after seeing the results.
+
 **What the gap actually means:**
 <!-- If the baseline matched your trained model, your fine-tuning added
      nothing — and that is a real finding, not a failure. Say it plainly. -->
 
-
+The trained model got 3 more of the 30 posts right, raising accuracy by 0.10,
+but macro F1 was essentially flat and slightly lower. The gain came mainly from
+fact-telling F1 improving from 0.000 to 0.526; analysis, hot-take, and reaction
+F1 all fell, with reaction at 0.000. So fine-tuning helped accuracy on this
+split but did not improve performance consistently across the four labels.
+Because this is one small test split, I should treat the result as preliminary.
 
 ---
 

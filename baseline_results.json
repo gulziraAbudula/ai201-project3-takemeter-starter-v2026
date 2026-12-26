@@ -1,0 +1,190 @@
+{
+  "model": "facebook/bart-large-mnli",
+  "n": 30,
+  "seed": 42,
+  "held_out": true,
+  "used_definitions": true,
+  "scores": {
+    "n": 30,
+    "accuracy": 0.3,
+    "f1_macro": 0.2676282051282051,
+    "per_label": {
+      "analysis": {
+        "precision": 0.6,
+        "recall": 0.42857142857142855,
+        "f1": 0.5,
+        "support": 7
+      },
+      "fact-telling": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 10
+      },
+      "hot-take": {
+        "precision": 0.2777777777777778,
+        "recall": 0.8333333333333334,
+        "f1": 0.4166666666666667,
+        "support": 6
+      },
+      "reaction": {
+        "precision": 0.16666666666666666,
+        "recall": 0.14285714285714285,
+        "f1": 0.15384615384615383,
+        "support": 7
+      }
+    }
+  },
+  "predictions": [
+    {
+      "text": "Kevin Garnett: One thing I want to speak on is just Wemby's development. If I'm him, I'm working on core strength because when... Paul will tell you, I don't have a... I'm not the biggest guy, right? But he'll tell you when I sit down and post up, can you move me?\nPaul Pierce: Nah, he strong.\nKevin Garnett: I'm probably one of the strongest people you could ever run up on, and not... I look, I look like how I look. But when it came down there to setting up on that block and then pinning and getting it off down there, yeah, I was the best at that. You know what I'm saying? So, I would love to work with big fella, but this generation has a preference on how they want to workout, and I have to respect that. But yeah, I'm open to all... Listen, I'm looking for big years from not just Wemby. I'm looking for big years from Chet, I'm looking for a big summer from Zion, I'm looking for a big, uh, uh, summer from, uh, Kyrie, I'm looking for JT to have a big summer.\n",
+      "gold": "fact-telling",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "This past season, future Hall of Famer and 40-year-old Kyle Lowry averaged 1.2 points and 0.8 assists on 16% shooting. What is the worst that a future NBA hall of famer has ever been at any point in their careers?\nNot doing this to trash Lowry because he\u2019s 40 and has had an incredible career, but that\u2019s what made me think of the question.\nhttps://www.basketball-reference.com/players/l/lowryky01.html \nThought it was interesting, because there are guys who started out slow, and others who held on for a long time.\nMy initial submission is Bob Cousy, who made a brief, very unsuccessful return seven years after his initial retirement: https://www.basketball-reference.com/players/c/cousybo01.html \nEdit: I see a bunch of people got caught up with the future Hall of Fame thing.\nLook who they let in. 6x all-star, champ with a key role on the team, Olympic gold as a nice addition, icon for a franchise. Whether one thinks the line should be higher or not, he\u2019s getting in.\n",
+      "gold": "hot-take",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "What Players that are currently in the NBA will be out of the league soon? Also What Player that is out of the NBA will likely not make it back\nCriteria for the first question:\n\nPlayer must at least be a rotation player at some point in his career",
+      "gold": "reaction",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "Interviewer: \"Jaxson Hayes got Slovenian citizenship, what is your view about that. You probably care about those things.\" Luka: \"Yes... I basically had nothing to do with that, so, I'm only playing for national team. But yes, boy is really okay. Good player, so it's amazing.\"",
+      "gold": "fact-telling",
+      "predicted": "reaction"
+    },
+    {
+      "text": "There are 9 teams in NBA history that have had 4 All-stars on them, the Celtics have 3 of them.\n1962 Celtics:\n\nBill Russell, Sam Jones, Tom Heinsohn and Bob Cousy were all named all stars.\n\nThis team had the mvp (Bill Russell) on it and including him, two other players were also named All-NBA second team.\n\n1975 Celtics:\n\nDave Cowens, Jo Jo White, John Havlicek, Paul Silas were all named all stars.\n\nThis team had 2 all defensive 1st team players and 2 all defensive 2nd team players. 3 of them were also named All-NBA second team\n\n1982-1983 76ers:\n\nMoses Malone, Julius Erving, Maurice Cheeks and Andrew Toney were all named all stars.\n\nThis team had 3 all defensive 1st team players and also the 6MOY in Bobby Jones.\n\n1997-1998 Lakers:\n\nShaquille O\u2019Neal, Eddie Jones, Nick Van Exel, and Kobe Bryant were all named All stars\n\nI have nothing extraordinary to say about this team.\n\n2005-2006 Pistons:\n\nChauncey Billups, Richard Hamilton, Ben Wallace and Rasheed Wallace were all named All stars.\n\nThis team had the DPOY (Ben Wallace) and 3 all defensive team players on it.\n\n2010-2011 Celtics:\n\nRajon Rondo, Ray Allen, Paul Pierce, and Kevin Garnett were all named All stars.\n\nNot a single player on this team averaged 20 points or above.\n\n2014-2015 Hawks:\n\nPaul Millsap, Kyle Korver, Al Horford and Jeff Teague were all named All stars.\n\nThis team also didn\u2019t have a player to average above 20 points. But along with that, the reason this team has 4 all stars is because Dwyane Wade was hurt, and withdrew from the game. His replacement was Kyle Korver.\n\n2016-2017 Warriors:\n\nKlay Thompson, Stephen Curry, Kevin Durant and Draymond Green were named All stars.\n\nThis team (and the next one) are the only teams on this list to have 2 of their players average 25 points (Kevin Durant and Stephen Curry). The closest was the 76ers team. This team also had the DPOY (Draymond Green).\n\n2017-2018 Warriors:\n\nKlay Thompson, Stephen Curry, Kevin Durant and Draymond Green were named All stars.\n\nNgl I just copy and pasted the previous players and put them here too. Nothing to say about it, we all knew they\u2019d be here too.\n\nOf all of these teams, only 2 of them didn\u2019t win 60 games or more.\n\n2011 Celtics: 56 - 26\n2018 Warriors: 58 - 24\n\nBesides them, every other team won 60 or more games.\n\nAlso, of all of these teams, only 4 of them won the Championship.\n\n1962 Celtics\n1983 76ers\n2017 and \u201818 Warriors\n\nAnd that\u2019s the post! I hope you enjoyed the read.",
+      "gold": "analysis",
+      "predicted": "analysis"
+    },
+    {
+      "text": "[Stein] One league source, after my story published, told TheSteinLine that the Celtics emerged from the weekend \u201cwith a real shot\u201d to win this race with a Jaylen Brown-centric offer \u2026 adding that Milwaukee has considered going ahead even without a third-team facilitator.\nUPDATE: One league source, after my story published, told TheSteinLine that the Celtics emerged from the weekend \u201cwith a real shot\u201d to win this race with a Jaylen Brown-centric offer \u2026 adding that Milwaukee has considered going ahead even without a third-team facilitator.\n\nSource: https://marcstein.substack.com/p/the-giannis-antetokounmpo-trade-latest-b5f ",
+      "gold": "fact-telling",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "Gristle__McThornbody\n\n1d ago\nLakers\nIdk about that but Kyrie is definitely the greatest ball handler in NBA history.",
+      "gold": "hot-take",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "[Stein] If the Bucks indeed choose Boston\u2019s offer over Miami\u2019s, sources say now, Milwaukee ownership\u2019s insistence on getting a bonafide star (Jaylen Brown) back for Giannis would be among the deciding factors \u2026 as much as the Bucks want to hold two lottery picks in Tuesday\u2019s draft.\nSource: https://open.substack.com/pub/marcstein/p/the-giannis-antetokounmpo-trade-latest-b5f?r=nuq3a&utm_medium=ios \n\nIf the Bucks indeed choose Boston\u2019s offer over Miami\u2019s, sources say now, Milwaukee ownership\u2019s insistence on getting a bonafide star (Jaylen Brown) back for Giannis would be among the deciding factors \u2026 as much as the Bucks want to hold two lottery picks in Tuesday\u2019s draft.",
+      "gold": "fact-telling",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "The NBA should make the In-Season Tournament rewards matter to the post-season.\nA little belated, but looking back on this year's IST, it's pretty impressive that it was both entertaining and competitive, and it kind of gave us a preview of the (West) Conference Finals and Finals match-ups.\n\nI'm not super keyed in to the media / talk show stuff so I don't know if people were talking about it more, but I hope the media hypes up the IST more in the future and pushes the NBA to make the rewards more meaningful to the post-season itself.\n\nImagine if winning the IST gave them home-court for the 1st round regardless of seeding, or some other post-season advantage that wasn't too crazy. But I can see arguments on that invalidating getting the 1st seed, etc. too.\n\nThoughts?",
+      "gold": "analysis",
+      "predicted": "reaction"
+    },
+    {
+      "text": "[Mackel] Pelicans, state of Louisiana expected to have a new, long-term lease agreement this fall\nFletcher Mackel:\n\nThe Pelicans securing a long-term lease agreement is the first step in triggering the renovation of the Smoothie King Center and the surrounding areas adjacent to the Caesars Superdome\n\nThe New Orleans Pelicans and the state of Louisiana could have a new, long-term lease agreement signed as soon as the fall of 2026, sources with knowledge of the ongoing negotiations tell WDSU.\n\nThe length of the deal could resemble the one state leaders agreed to with the New Orleans Saints in October 2025.\n\nThe New Orleans Saints (National Football League) and New Orleans Pelicans (National Basketball Association) are owned by Gayle Benson.\n\nThe Saints agreement with the state, keeping the nearly 60-year-old NFL team as the primary tenants of the Caesars Superdome, is a 10-year lease through 2035. The deal includes the option for four five-year extensions through 2055.\n\nThe Pelicans' current lease with the state ends in 2029.\n\nThe new deal would keep the NBA team, which has played in New Orleans since 2002, in a renovated Smoothie King Center for a decade and include extensions similar to the Saints' deal.\n\nThe Pelicans securing a long-term lease agreement is the first step in triggering the renovation of the Smoothie King Center and surrounding areas adjacent to the Caesars Superdome.\n\nSources tell WDSU that if a long-term deal between the NBA team and state cannot be reached, renovations to the Smoothie King Center would be designed differently.\n\nThat said, one person speaking to WDSU on the condition of anonymity said, \u201cWe both want this deal to happen and understand the importance of getting it done.\u201d\n\nIf a new lease agreement is achieved by fall 2026, lead negotiators for the Pelicans and the state of Louisiana will work on finalizing financial aspects of the project.\n\nSource: https://www.wdsu.com/article/new-orleans-pelicans-smoothie-king-center-agreement/71618635 ",
+      "gold": "fact-telling",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "Wondering if there was any before\nHas there ever been a nba prospect that is 6\u20193 or under that could\u2019ve been drafted over wemby in a hypothetical draft?",
+      "gold": "hot-take",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "The term \u201cgentleman sweep\u201d is too broad\nIt should be used to describe a series where one team goes up 3-0, loses game 4, and wins game five. That actually feels like a \u201cgentlemanly\u201d act more so than just any 5 game series",
+      "gold": "analysis",
+      "predicted": "reaction"
+    },
+    {
+      "text": "mr_kap_\n\n1d ago\nemoji:AUS: Australia\nGot injured that first year with the Celtics when he was playing like a MVP candidate. Then after that yeh, we all saw what happened ahahahah. Definitely not succesful as the leader at the Celtics lmao\n\nRegardless Kyrie is an almost perfect number two, especially from his brooklyn/mavs career where he was MEGA efficient. Basically always really really close to 50/40/90. (P.S. do NOT look at his performances in 2024 NBA finals away from home though lmao)",
+      "gold": "reaction",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "Yeah just shows that the WC has far and away the biggest sports footprint in terms of viewership of single events (I imagine Olympics have a big footprint as well in terms of aggregate unique viewership across the entirety of the event, but doubt any single event rivals each big WC game)",
+      "gold": "reaction",
+      "predicted": "fact-telling"
+    },
+    {
+      "text": "Multiple NBA big men are reportedly trying to find a way to play alongside Wemby on the Spurs, per @mikecwright (h/t @TheNBABase)\nWhich big men do you want to see play alongside wemby ?\nPersonally i want to see players like aaron gordon , Naz reid , sabonis \u2026",
+      "gold": "reaction",
+      "predicted": "reaction"
+    },
+    {
+      "text": "[Fischer] Per source: D\u2019Angelo Russell has opted in to his 2026-27 player option with the Wizards worth $6 million.\nSource: https://open.substack.com/pub/marcstein/p/the-nbas-latest-trade-free-agency?r=nuq3a&utm_medium=ios \n",
+      "gold": "fact-telling",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "What's your unpopular or controversial opinion about the NBA?\nI have an unpopular or controversial opinion that I'll put in the comments so you can judge me. Please be prepared to defend your unpopular opinions.\n\nPlease upvote well-reasoned or well-defended opinions even if you strongly disagree. Don't upvote non-factual or indefensible statements, though. Those aren't unpopular opinions, they are just wrong.\n\nEven though I give these instructions, it's likely that the opinions that get the most upvotes are not really unpopular or controversial. Sorting by \"controversial\" often reveals the truly unpopular or controversial opinions. Another option is to scroll down to the bottom of the rankings, but sometimes those are the non-factual or indefensible statements that everyone downvotes.",
+      "gold": "hot-take",
+      "predicted": "reaction"
+    },
+    {
+      "text": "[Charania] Atlanta Hawks guard CJ McCollum has agreed to a one-year, $21 million contract extension with the franchise, plus a trade kicker.\nAtlanta Hawks guard CJ McCollum has agreed to a one-year, $21 million contract extension with the franchise, plus a trade kicker, agent Sam Goldfeder of Excel Sports Management tells ESPN. McCollum has been eligible for an extension until June 30 and commits to a new deal that keeps him out of free agency.\n\nPer Jake Fischer: CJ McCollum has a 7.5% trade kicker in his one-year, $21 million extension to stay with Atlanta, per source.\n\nhttps://www.espn.com/nba/story/_/id/49135921/cj-mccollum-stays-hawks-1-year-21m-extension ",
+      "gold": "fact-telling",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "[Highkin] A new name that\u2019s started to circulate in the last day or two in connection to the Blazers\u2019 coaching opening, in addition to confirmed finalists Micah Nori and Tyler Lashbrook: Knicks associate HC Chris Jent.\nSean Highkin:\n\nA new name that\u2019s started to circulate in the last day or two in connection to the Blazers\u2019 coaching opening, in addition to confirmed finalists Micah Nori and Tyler Lashbrook: Knicks associate HC Chris Jent.\n\nSource: https://imgur.com/a/knicks-coach-YziN7cg ",
+      "gold": "fact-telling",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "Lost in the Knicks winning the NBA Championship last week: Jalen Brunson (2,240) has passed Kyrie Irving (2,211) in total career playoff points. He is just 30 away from passing Giannis Antetokounmpo (2,270)\nAfter dropping 45 in the Game 5 closeout to clinch the title in San Antonio, Jalen Brunson has climbed the all-time playoff scoring list, passing Kyrie Irving and other players along the way.\n\nBrunson now sits at 2,240, tied with Hall of Famer Bob Pettit, and trails right behind Donovan Mitchell (2,251), Isiah Thomas (2,261) and Giannis Antetokounmpo (2,270) just ahead of him on the list.\n\nIn this playoff run alone he passed Allen Iverson, Moses Malone, David Robinson, Gary Payton, George Gervin, Jason Kidd and Steve Nash.\n\nBrunson also now ranks 3rd on the Knicks\u2019 all-time playoff scoring list with 1,796 points.\n\nIf the Knicks remain contenders and keep this core together, Brunson should be able to keep climbing.",
+      "gold": "fact-telling",
+      "predicted": "analysis"
+    },
+    {
+      "text": "EmergencyAccording94\n\n3d ago\nProfile Badge for the Achievement Top 1% Commenter Top 1% Commenter\nSGA is more talented and will put up better numbers against most teams in the regular season.\n\nBut their builds and shot diet contribute to their playoff numbers. Brunson isn\u2019t really bothered by physicality and already takes a lot of tough shots. He will rarely, if ever, shoot 60% TS in a season. But his efficiency won\u2019t drop by a lot when facing playoff physicality.\n\nAs for SGA, playoff whistles are different. It is kinda unfair to him because it is hard to change the habit you have all season. When you are not getting the calls you usually get and teams are suddenly allowed to be more physical with you, it can bother you a lot. He was also missing offensive help in the Spurs series so his drop off is understandable.",
+      "gold": "analysis",
+      "predicted": "analysis"
+    },
+    {
+      "text": "[Amick] League sources say the Blazers would have serious interest in Jaylen Brown if the Celtics made him available. Similarly, league sources say the Timberwolves have strong interest in Derrick White. The Celtics are among many teams interested in Trey Murphy III if they don\u2019t land Antetokounmpo.\nWith the Milwaukee Bucks\u2019 self-imposed deadline of Tuesday\u2019s first round of the NBA Draft fast approaching, there remains some mystery as to whether the Bucks will, in fact, follow the playbook laid out by co-owner Jimmy Haslam.\n\nThe Boston Celtics, as has been the case for some time now, have serious interest and remain a significant threat to derail Miami Heat president Pat Riley\u2019s plans in the 11th hour of negotiations. If, that is, the Celtics are willing to do what it takes before this (unofficial) buzzer sounds to get a deal done.\n\nOf all the questions that remain unanswered on this front, and which will likely dictate how it all ends, that might top the list. The Celtics have gone to great lengths to avoid the elephant in the room here, but Jaylen Brown would need to be part of any deal for Antetokounmpo. And if Boston had its way, it seems, the conversation would start and end there with a one-for-one swap of fellow All-Stars who are still in their respective primes (Antetokounmpo is 31; Brown is 29). Lest anyone forgets, Brown is coming off his best season yet, finishing sixth in MVP voting.\n\nIt\u2019s unclear if the Bucks would look to build around Brown as a centerpiece, as many rival executives have recently predicted, or perhaps rebuild by sending him elsewhere for young players and picks. But whichever path they might select, it\u2019s widely believed that Brown alone wouldn\u2019t be enough for Milwaukee.\n\nBoston could add up to three future first-round picks in the deal, and the fact that Antetokounmpo is known to be comfortable signing an extension with the Celtics should, in theory, compel them to go all-in here. After all, Antetokounmpo is a champion, two-time MVP and former Defensive Player of the Year whose overall body of work far exceeds Brown\u2019s. All-time greats who plan on dominating for years to come just don\u2019t hit the market all that often.\n\nThen again, the Celtics\u2019 desperation level simply isn\u2019t at the level of the Heat\u2019s. By all accounts, Boston could forge ahead with the Brown-Jayson Tatum dynamic duo and look for other ways to upgrade the frontcourt. To that end, league sources say the Celtics are among the many teams with interest in the New Orleans Pelicans\u2019 Trey Murphy III (if they don\u2019t land Antetokounmpo).\n\nSpeaking of Plan Bs, league sources say the Portland Trail Blazers would have serious interest in Brown if the Celtics made him available. The Blazers have been among the suitors for Antetokounmpo since the February trade deadline but appear to be on the outside looking in at the moment. Similarly, league sources say the Minnesota Timberwolves \u2014 whose Antetokounmpo pursuit also appears to have cooled \u2014 have strong interest in the Celtics\u2019 Derrick White.\n\nhttps://www.nytimes.com/athletic/7375466/2026/06/19/giannis-antetokounmpo-nba-trade-jaylen-brown/?source=user_shared_article&unlocked_article_code=1.rVA.mjyT.f5hguJamyLCu ",
+      "gold": "hot-take",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "Rank which shot is the most clutch: Ray Allen 3pt, Kawhi\u2019s buzzer beater or OG\u2019s last second tip-in?\nWhich of these shots would you rank as the most clutch playoff shot of the past 15-years?\n\nI know they are all super clutch and important shots in NBA playoff history, but out of these 3 which would you say was the most clutch?",
+      "gold": "reaction",
+      "predicted": "analysis"
+    },
+    {
+      "text": "RedHammer1441\n\n2d ago\n\n\nOnly debate here is Wade or SGA for 3-4.\n\nSGA is nowhere near the defender 2003 Kobe was. Their playmaking gap really isn\u2019t that big either.\n\nYou\u2019d also be surprised by there being a pretty significant gap in usage between SGA and 03 Kobe.",
+      "gold": "analysis",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "How each NBA team assembled their current rosters Visualized\nA few months ago I found out that the Timberwolves were able to acquire the draft rights to Jaden McDaniels in part because of the 2007 Trade of Kevin Garnett to the Celtics. It made me wonder, could you visualize how an NBA team assembled their entire roster just by charting out Draft picks, Trades, and Free Agency Signings? This question started a months long journey of compiling the information and then making family tree style visualizations for each team. About a week ago I posted a number of these in the various team subreddits and received a lot of very helpful feedback and a number of people urging me to post all of the trees in the main nba sub. Below is the result of this hobby project that has taken up a majority of my free time in the back half of this season.\n\nTimberwolves\n\nRoster Tree\n\nRoster Tree broken down by GM\n\nI wanted to do my team first. The wolves are still deriving draft value from their 2nd ever pick: Doug West in the 2nd Round of the 1989 Draft. His Trade tree currently feeds into Ayo Dosunmu, Julian Phillips, and Rocco Zikarsky.\n\nKnicks\n\nRoster Tree\n\nRoster Tree broken down by GM\n\nThe champions. This was my favorite trade tree outside of the Timberwolves because it contains the only trade involving a Head Coach. In 1995 the Knicks traded Pat Riley to the Heat for a 1996 Atlanta 1st. That pick started a tree that eventually resulted in the Knicks getting Mitchell Robinson.\n\nSpurs\n\nRoster Tree\n\nRoster Tree broken down by GM\n\nThe Spurs, have 7 players who have never played anywhere but their team which is one of the highest in the league.\n\nThunder\n\nRoster Tree\n\nI know Presti has a good reputation but if anything after doing this tree I think he is underrated. The trades he makes are so rarely a net negative. This trade tree has the oldest draft pick still providing a team value. In 1977, the Supersonics drafted Jack Sikma, who's trade tree started in 1986 when he was traded to the Bucks. That trade started a tree that eventually resulted in the Thunder getting Jared McCain earlier this year.\n\nPistons\n\nRoster Tree\n\nRoster Tree broken down by GM\n\nThe earliest draft pick still providing the Pistons value is their 2019 1st (Sekou Doumbouya) who they traded to the Nets in 2021, which is one of the most shallow trees in the league. Really shows how well they've bounced back in the past few years to assemble the team they have.\n\nCeltics\n\nRoster Tree\n\nThe celtics tree is crazy for the amount of trades. It's pretty well known that they received the pick for Jaylen Brown in the trade that sent KG and Paul Pierce to the Nets. But less known is that every player on their roster not signed in free agency or drafted with their own picks is on the Celtics partially as a result of that trade. Insane value.\n\nNuggets\n\nRoster Tree\n\nThe Carmelo Anthony trade involved way more players than I originally thought.\n\nLakers\n\nRoster Tree\n\nRoster Tree broken down by GM\n\nVery cool that 3 trades done by Jerry West are still proving the Lakers value to this day.\n\nCavaliers\n\nRoster Tree\n\nThis trade tree contains the oldest trade still providing a team value. On June 17, 1986 the Cavs traded a future 2nd for the draft rights to a guy by the name of Mark Price (pretty good value if you ask me). Also kind of cool that Tyrese Proctor is the only guy who is on his team because of a trade involving Lebron James because his move to the Heat was actually a sign and trade.\n\nRockets\n\nRoster Tree\n\nThe KD trade looms large here and the Rockets only have 6 guys on their roster that were acquired by trade.\n\nHawks\n\nRoster Tree\n\nNo real notes, just want to say it's cool that Jeff Teague is here.\n\nRaptors\n\nRoster Tree\n\nRaptors have one of the more disconnected trade trees, a lot of little trades and they are one of 2 teams that currently controls NO picks other than their own (the other is the lakers)\n\n76ers\n\nRoster Tree\n\nRoster Tree broken down by GM\n\nThe most simple trade tree in the league. Really remarkable how few trades are providing the team value, but that pick that became De'Aaron Fox nearly ended in disaster because if you look, it turned into the Jason Tatum pick and then Markelle Fultz. 76ers probably very glad they got off that pick and turned it into Tyrese Maxey.\n\nMagic\n\nRoster Tree\n\nIn my first draft of this tree I forgot to list 3 players in the Dwight Howard trade so it looked like the Magic traded Jason Richardson for 10 players, which is a bit of an overpay if you ask me.\n\nSuns\n\nRoster Tree\n\nThis tree got sort of bunched up on the right side, so apologies for that. The suns have a lot of trades that really didn't go their way recently and the fact that the only player on their roster there after the Beal trade being Royce O'Neale is not a fun fact. However, the KD trade is very cool to see with 5 teams involved (there were 7 total but only 5 sent picks or players to the Suns)\n\nHornets\n\nRoster Tree\n\nHornets trade a lot\n\nHeat\n\nRoster Tree\n\nThis trade tree is pretty uncomplicated but if the Giannis trade rumors are true, it is definitely about to get more complicated.\n\nTrail Blazers\n\nRoster Tree\n\nI did not know that Damian Lillard was a Nets pick originally. Not much else to say about this tree.\n\nClippers\n\nRoster Tree\n\nI wish there was an easier way to show this but that John Wall/Luke Kennard Trade in 2023 provided an insane amount of branches and value to the Clippers.\n\nWarriors\n\nRoster Tree\n\nOutside of Mark Jackson, the oldest draft pick providing the Warriors value isn't one used in a trade tree but instead is Steph Curry. Also I had no idea that the pick that became Draymond Green was not originally a Warriors pick, but was traded to the Warriors by the Nets\n\nBucks\n\nRoster Tree\n\nRoster Tree broken down by GM\n\nAnother one of the older trade trees, going all the way back to 1992.\n\nBulls\n\nRoster Tree\n\nRoster Tree broken down by GM\n\nA little sad that none of the active trade trees go back to the MJ days, but it's nice that Derrick rose's Tree is still active\n\nPelicans\n\nRoster Tree\n\nOne of the harder trees to organize, the Pelicans love making trades involving a large number of players only to make multiple smaller trades involving players from multiple big packages. They still have 2 picks from the \"New Orleans Hornets\" days providing value (Anthony Davis and Nerlens Noel)\n\nMavericks\n\nRoster Tree\n\nMan they really got hosed in the Luka trade. I know that's not a new take but seeing it laid out like this really drives it home.\n\nGrizzlies\n\nRoster Tree\n\nThey still 6 Vancouver picks providing value!\n\nKings\n\nRoster Tree\n\nRoster Tree broken down by GM\n\nKings made so many trades in 2025.\n\nJazz\n\nRoster Tree\n\nRoster Tree broken down by GM\n\nThe Rudy Gobert Trade looms large in this tree.\n\nNets\n\nRoster Tree\n\nWow that Mikal Bridges trade really involved a lot of picks, huh.\n\nPacers\n\nRoster Tree\n\nRoster Tree broken down by GM\n\nDefinitely not the most a team has gotten from trading Paul George but Haliburton, Siakam, Huff, Zubac, Kobe Brown, Nembahrd, Sheppard, and Furphy is still a pretty good return all things considered.\n\nWizards\n\nRoster Tree\n\nThe Chris Paul/Bradley Beal trade involved soooo many assets and won't complete for another 4 drafts.\n\nFAQ:\n\nThis trade doesn't show every team that was involved\n\nThe trades are presented from the perspective of the team being shown. For example, in the Kevin Durant trade to the Rockets, there were 7 teams involved, but not every team sent a pick or a player to every other team. So from the perspective of the Rockets, the only teams that sent them anything are the hawks and suns, so they are the only teams shown.\n\nI don't see X trade that I know this team made\n\nThese trade trees do not cover every transaction by a team, but instead only the draft picks/free agent signings/trades that are still providing the team value. I also elected not to show how the teams acquired each of their future picks because it was complicated enough already and instead I decided to just show which draft picks the team has in the \"Future draft picks\" Box\n\nWhy isn't there a version of X Team broken down by GM\n\nI wanted to get this out before the rush of trades at the draft (hopefully the Giannis trade didn't happen while I was writing this) so I had to cut it short, but I will be editing the album and adding teams as I complete them over the next few weeks",
+      "gold": "analysis",
+      "predicted": "analysis"
+    },
+    {
+      "text": "Og Anunoby\u2019s First Move After Winning The Nba Championship Was Handpicking Five Shelter Cats In New York City For Adoption - Three Have Already Found Homes Within Days\n",
+      "gold": "fact-telling",
+      "predicted": "reaction"
+    },
+    {
+      "text": "Ghillie_Spotto\n\n2d ago\nObviously, no one is crying for the Celtics, but Lewis and Bias dying definitely had massive ripples through NBA history. Pretty wild to think how different the NBA in the 90s would have been if they were alive.\n\nCan't take anything for granted.",
+      "gold": "reaction",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "badboysareback808\n\n19h ago\nemoji:det-4: Pistons\nAusar has to win the Most Wide Open Miss category. Dude throws up airballs so regularly.",
+      "gold": "reaction",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "Rank This Decade\u2019s NBA Finals\nMy list:\n\n2026 (Knicks vs. Spurs) - I don\u2019t think you can find another series this decade where every single game is an instant classic. Even at only 5 games, this is my top pick easily, especially with Game 4 being arguably the best game of the decade thus far.\n\n2021 (Bucks vs. Suns) - Games 4, 5, and 6 plus Giannis\u2019 50-piece in the closeout is one of the best 3-game stretches I\u2019ve ever watched. Only reason it isn\u2019t number one for me is the first half of the series was super forgettable.\n\n2025 (Thunder vs. Pacers) - If Hali doesn\u2019t get hurt this is almost certainly number two and probably gets close to one. Just hard to put it higher than this when the outcome felt obvious and inevitable after the first quarter of Game 7.\n\n2022 (Warriors vs. Celtics) - Games 1, 4, and 5 are all fantastic on rewatch and it was awesome seeing Steph finally get his Finals MVP. Fun and absolutely worth revisiting for Steph\u2019s dominance alone, I just don\u2019t like it as much as the other three.\n\n2023 (Nuggets vs. Heat) - Game 5 is an amazing clincher and Miami\u2019s comeback in Game 2 was pretty fun. Outside of that, I couldn\u2019t tell you a single thing about what happened in this series. And that says a lot given how well Murray and Jokic played.\n\n2020 (Lakers vs. Heat) - Game 5 is great, but the rest of the series just didn\u2019t excite me at all and there\u2019s really no replay value for me without a crowd due to COVID.\n\n2024 (Celtics vs. Mavericks) - Everyone remembers the Pritchard half court shot in Game 5 but that\u2019s basically it. There really isn\u2019t even a true signature performance in the entire series outside of *maybe* Porzingis\u2019 Game 1, and outside of Game 3 none of these are worth even revisiting for a rewatch unless you\u2019re a Celtics fan.",
+      "gold": "hot-take",
+      "predicted": "hot-take"
+    },
+    {
+      "text": "[Marquez] Spurs\u2019 deep playoff run generated $36.2M in economic impact, Visit San Antonio says\nRJ Marquez:\nSan Antonio\u2019s recent thrilling Spurs playoff run delivered an estimated $36.2 million in economic impact from game ticket sales and visitor spending on hotels, food and transportation, according to Visit San Antonio. The tourism agency said the estimate also includes a boost to San Antonio businesses and media exposure from national and international television outlets.\nVisit San Antonio broke down the projected impact by playoff round, putting the first two rounds at $3.5 million each, the Western Conference finals at nearly $6.8 million, and the NBA Finals \u2014 with the study projected for a seven-game series \u2014 at about $22 million. San Antonio hotels and tourism saw a significant surge of business from New York Knicks fans who traveled to watch Game 1, Game 2 and Game 5 at the Frost Bank Center.\nSource: https://www.ksat.com/news/local/2026/06/19/spurs-playoff-run-generated-dollar362m-economic-impact-ticket-buyers-from-around-world/ \n",
+      "gold": "analysis",
+      "predicted": "hot-take"
+    }
+  ]
+}
