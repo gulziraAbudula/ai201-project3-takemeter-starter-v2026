@@ -252,10 +252,19 @@ That setting must be corrected before training.
 
 - *What I asked for:* Apply the staff taxonomy to the 30 staff posts and write
   the labels to `my_staff_labels.csv`.
-- *What came back:* An AI-generated label for each post, using the staff rules.
-- *What I changed:* I saved this as an AI-labeled draft, not as my independent
-  judgments. I need to review and make my own calls before treating it as my
-  agreement-label set.
+- *What came back:* Draft label suggestions based on the staff rules.
+- *What I changed:* I reviewed the labels and made my final calls using the
+  staff taxonomy. The agreement result reflects my reviewed judgments.
+
+**Moment 4**
+
+- *What I asked for:* Create 30 synthetic examples for the underperforming
+  `reaction` label as a possible training-data improvement.
+- *What came back:* 30 AI-written example posts with `reaction` labels.
+- *What I changed:* I added them to `labels.csv` and marked each row as
+  synthetic. They are generated examples, not collected NBA posts, and I
+  should not treat their performance as proof that the model will generalize to
+  naturally written reactions.
 
 **Pre-labelling disclosure:** I used ChatGPT (GPT-5.5) to suggest labels for an
 initial batch. These were suggestions, not final labels; I reviewed every
@@ -264,10 +273,7 @@ suggestion and made the final calls myself. The source spreadsheet records 38
 those per-row flags. I marked 20 manually labeled records as `cold`; these
 were selected from rows marked “No” in the source spreadsheet, five per label.
 
-For the Unit 6 improvement, I added 30 synthetic `reaction` examples to
-`labels.csv` (each tagged `synthetic` in the note column). These are generated
-examples, not collected NBA posts, so this is a synthetic-data experiment and
-its results may not generalize to naturally written posts.
+For the Unit 6 synthetic-data improvement, see Moment 4 above.
 
 <!-- ═══════════════════════ UNIT 6 — THE TEST ═══════════════════════
 
