@@ -313,16 +313,14 @@ Because this is one small test split, I should treat the result as preliminary.
 <!-- Five criteria across three seeds. The notebook's section 6 prints the
      spread table; the Target and Verdict columns are yours. -->
 
-| Measure | Seed 42 | Seed 7 | Seed 2024 | Spread |
-|---|---|---|---|---|
-| Overall accuracy | 0.400 | 0.367 | 0.333 | 0.067 |
-| Macro F1 | 0.266 | 0.194 | 0.125 | 0.141 |
-| F1 — `analysis` | 0.250 | 0.000 | 0.000 | 0.250 |
-| F1 — `hot-take` | 0.286 | 0.000 | 0.000 | 0.286 |
-| F1 — `reaction` | 0.000 | 0.250 | 0.000 | 0.250 |
-| F1 — `fact-telling` | 0.526 | 0.526 | 0.500 | 0.026 |
+| Criterion | Target | Seed 1 | Seed 2 | Seed 3 | Verdict |
+|---|---|---|---|---|---|
+| 1. Overall accuracy | At least 0.60 in each seed | 0.400 | 0.367 | 0.333 | MISSED |
+| 2. Macro F1 | At least 0.50 in each seed | 0.266 | 0.194 | 0.125 | MISSED |
+| 3. Per-label F1 | At least 0.35 for every label in each seed | 0.000 (min) | 0.000 (min) | 0.000 (min) | MISSED |
+| 4. Accuracy spread | No more than 0.10 across seeds | 0.067 | 0.067 | 0.067 | MET |
+| 5. Confidence gap | At least 0.10 in each seed | 0.800 | 0.400 | 0.400 | MET |
 
-Accuracy moved 0.067 across seeds. Enough that a criterion landing within that band can't really be called either way.
 
 ### Confusion matrix
 
@@ -357,11 +355,11 @@ model. Your agreement report is the thing that can tell you which.
 
 | # | Criterion | Target | Verdict | How I decided |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
+| 1 | Overall accuracy | At least 0.60 in each seed | MISSED | The three accuracies were 0.400, 0.367, and 0.333, so none reached 0.60. |
+| 2 | Macro F1 | At least 0.50 in each seed | MISSED | Macro F1 was 0.266, 0.194, and 0.125, so none reached 0.50. |
+| 3 | F1 for each label | At least 0.35 for every label in each seed | MISSED | At least one label fell below 0.35 in every seed; in seed 2024, `analysis`, `hot-take`, and `reaction` all scored 0.000. |
+| 4 | Accuracy consistency | Accuracy spread no more than 0.10 | MET | Accuracy ranged from 0.333 to 0.400, giving a spread of 0.067. |
+| 5 | Confidence calibration | At least 0.10 gap between the most- and least-confident thirds in each seed | MET | The confidence gaps were 0.800, 0.400, and 0.400 in seeds 42, 7, and 2024, all above 0.10. |
 
 **Diagnoses**
 
@@ -373,7 +371,40 @@ model. Your agreement report is the thing that can tell you which.
      ⚠️ Use your agreement report as evidence. It is the only instrument you
      have that can tell a LABELLING problem from a MODEL problem, and this
      section is graded on whether you used it that way. -->
+- **Criterion 1 — overall accuracy: missed. Cause: too few examples and too little
+  data to learn all four boundaries reliably.** Accuracy was 0.400, 0.367, and
+  0.333, all below the 0.60 target. With only 200 posts in the training set and
+  about 30 posts in each test split, each run is sensitive to a few
+  predictions. The model also repeatedly defaults to `fact-telling`: it was
+  predicted for all 10 true `fact-telling` posts and for nearly every miss,
+  including 7/7 true `reaction` posts in seed 42 and all 7 true `analysis`
+  posts in seeds 7 and 2024. That is a model/data limitation, not evidence that
+  accuracy failed for one reason only.
 
+- **Criterion 2 — macro F1: missed. Cause: too few examples for the harder labels
+  and weakly learned label boundaries.** Macro F1 fell from 0.266 to 0.194 to
+  0.125 across the three seeds, far below 0.50. `fact-telling` remained relatively
+  stable at 0.526, 0.526, and 0.500, while `analysis`, `hot-take`, and
+  `reaction` had F1 values of 0.250/0.000/0.000, 0.286/0.000/0.000, and
+  0.000/0.250/0.000. This instability is consistent with only 43–65 examples per
+  label overall and 6–10 test examples per label. The agreement report does not
+  point to a widespread labeling problem: I agreed with staff on 29 of 30 posts.
+  My sole disagreement was staff `hot-take` versus my `analysis`, so the
+  available evidence is too sparse to claim that broad labeling inconsistency
+  caused this miss.
+
+- **Criterion 3 — per-label F1: missed. Cause: weak label boundaries for
+  `reaction`, `analysis`, and `hot-take`, with too few examples to stabilize
+  them.** In every seed at least one label scored below 0.35; in the worst seed,
+  every non-`fact-telling` label scored 0.000. The most visible boundary problem
+  was `reaction` versus `fact-telling`: seed 42 classified all 7 true
+  `reaction` posts as `fact-telling`, with no true `fact-telling` post classified
+  as `reaction`. My agreement report had only one disagreement, staff
+  `hot-take` versus mine `analysis`, so it does not directly confirm repeated
+  inconsistency on the `reaction` boundary. Together, the sparse agreement
+  evidence and the seed-to-seed collapses suggest that the model cannot learn
+  these boundaries reliably from 200 examples, rather than a demonstrated
+  mismatch in my own labels.
 
 
 ---
