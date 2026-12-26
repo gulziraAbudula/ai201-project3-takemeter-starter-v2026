@@ -248,6 +248,15 @@ That setting must be corrected before training.
   definitions. I reviewed and corrected the suggestions rather than treating
   them as answers to copy.
 
+**Moment 3**
+
+- *What I asked for:* Apply the staff taxonomy to the 30 staff posts and write
+  the labels to `my_staff_labels.csv`.
+- *What came back:* An AI-generated label for each post, using the staff rules.
+- *What I changed:* I saved this as an AI-labeled draft, not as my independent
+  judgments. I need to review and make my own calls before treating it as my
+  agreement-label set.
+
 **Pre-labelling disclosure:** I used ChatGPT (GPT-5.5) to suggest labels for an
 initial batch. These were suggestions, not final labels; I reviewed every
 suggestion and made the final calls myself. The source spreadsheet records 38
@@ -304,30 +313,39 @@ Because this is one small test split, I should treat the result as preliminary.
 <!-- Five criteria across three seeds. The notebook's section 6 prints the
      spread table; the Target and Verdict columns are yours. -->
 
-| Criterion | Target | Seed 42 | Seed 7 | Seed 2024 | Verdict |
-|---|---|---|---|---|---|
-| 1.  |  |  |  |  |  |
-| 2.  |  |  |  |  |  |
-| 3.  |  |  |  |  |  |
-| 4.  |  |  |  |  |  |
-| 5.  |  |  |  |  |  |
+| Measure | Seed 42 | Seed 7 | Seed 2024 | Spread |
+|---|---|---|---|---|
+| Overall accuracy | 0.400 | 0.367 | 0.333 | 0.067 |
+| Macro F1 | 0.266 | 0.194 | 0.125 | 0.141 |
+| F1 — `analysis` | 0.250 | 0.000 | 0.000 | 0.250 |
+| F1 — `hot-take` | 0.286 | 0.000 | 0.000 | 0.286 |
+| F1 — `reaction` | 0.000 | 0.250 | 0.000 | 0.250 |
+| F1 — `fact-telling` | 0.526 | 0.526 | 0.500 | 0.026 |
+
+Accuracy moved 0.067 across seeds. Enough that a criterion landing within that band can't really be called either way.
 
 ### Confusion matrix
 
 <!-- ⚠️ TYPED AS A MARKDOWN TABLE. The notebook prints one ready to paste.
      An image of a matrix earns nothing. -->
 
-| true \ predicted |  |  |  |
-|---|---|---|---|
-| **** |  |  |  |
-| **** |  |  |  |
-| **** |  |  |  |
+| true \ predicted | analysis | hot-take | reaction | fact-telling |
+|---|---|---|---|---|
+| **analysis** | 1 | 0 | 0 | 6 |
+| **hot-take** | 0 | 1 | 0 | 5 |
+| **reaction** | 0 | 0 | 0 | 7 |
+| **fact-telling** | 0 | 0 | 0 | 10 |
 
 **My biggest off-diagonal number, and what it means:**
 <!-- Not "the model made mistakes" — WHICH boundary it didn't learn, and which
      direction. "7 real analysis posts were called hot_take and only 3 went the
      other way" is a direction, not just an error rate. -->
+Biggest confusion: 7 real `reaction` posts called `fact-telling`.
+The other direction: 0 real `fact-telling` posts called `reaction`.
 
+That's lopsided — the model leans toward `fact-telling` on this pair.
+A direction like that usually points at your labelling rather than the
+model. Your agreement report is the thing that can tell you which.
 
 
 ---
@@ -367,6 +385,11 @@ Because this is one small test split, I should treat the result as preliminary.
      Remember you labelled these 30 under the STAFF taxonomy in
      data/staff_taxonomy.md, not your own — so every argument below is made
      from those definitions and those decision rules. -->
+
+**Important:** `my_staff_labels.csv` currently contains AI-generated labels,
+not independent labels from me. An agreement score computed from it would
+measure AI-vs-staff agreement, not my own; I need to review and replace labels
+with my judgments before reporting my agreement rate.
 
 **Agreement rate:** ___ / 30 = ___%
 
