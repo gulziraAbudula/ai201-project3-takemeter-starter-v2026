@@ -229,24 +229,28 @@ That setting must be corrected before training.
 
 **Moment 1**
 
-- *What I asked for:* Generate boundary examples for my four labels, including
-  cases from NBA forums beyond r/nba.
-- *What came back:* Examples about quoted opinions versus hot-takes, statistical
-  analysis versus fact-telling, discussion prompts, and counterfactual claims.
-- *What I changed:* I used these to clarify that I should label the post's
-  purpose: simply reporting a quote is fact-telling, while evidence-based
-  interpretation is analysis and unverifiable prediction is a hot-take.
+- *What I asked for:* Help me stress-test my four definitions by brainstorming
+  borderline NBA examples, including posts from forums beyond r/nba.
+- *What came back:* Possible label interpretations for quoted opinions,
+  statistics, discussion prompts, and counterfactual claims.
+- *What I changed:* I treated the examples as feedback on my rules, not as an
+  answer key. I clarified that I label a post by its main purpose: reporting a
+  quote is fact-telling, evidence-based interpretation is analysis, and an
+  unverifiable prediction is a hot-take.
 
 **Moment 2**
 
-- *What I asked for:* Suggest labels for an initial batch of Reddit posts using
-  my four-label taxonomy.
-- *What came back:* Draft labels for posts in that batch.
-- *What I changed:* I manually reviewed and corrected the suggestions; I did
-  not use AI suggestions as final labels without review.
+- *What I asked for:* Give me candidate labels for an initial batch of Reddit
+  posts based on my taxonomy.
+- *What came back:* Draft label suggestions that gave me a starting point for
+  checking the posts.
+- *What I changed:* I read each post and made the final decision using my
+  definitions. I reviewed and corrected the suggestions rather than treating
+  them as answers to copy.
 
-**Pre-labelling disclosure:** I used ChatGPT (GPT-5.5) for initial label
-suggestions and reviewed every suggestion. The source spreadsheet records 38
+**Pre-labelling disclosure:** I used ChatGPT (GPT-5.5) to suggest labels for an
+initial batch. These were suggestions, not final labels; I reviewed every
+suggestion and made the final calls myself. The source spreadsheet records 38
 “Yes,” 161 “No,” and one blank, but the final `labels.csv` does not preserve
 those per-row flags. I marked 20 manually labeled records as `cold`; these
 were selected from rows marked “No” in the source spreadsheet, five per label.
