@@ -264,6 +264,11 @@ suggestion and made the final calls myself. The source spreadsheet records 38
 those per-row flags. I marked 20 manually labeled records as `cold`; these
 were selected from rows marked “No” in the source spreadsheet, five per label.
 
+For the Unit 6 improvement, I added 30 synthetic `reaction` examples to
+`labels.csv` (each tagged `synthetic` in the note column). These are generated
+examples, not collected NBA posts, so this is a synthetic-data experiment and
+its results may not generalize to naturally written posts.
+
 <!-- ═══════════════════════ UNIT 6 — THE TEST ═══════════════════════
 
      Don't fill these in during unit 5.
@@ -477,23 +482,48 @@ than merely appearing beside it.
 
 **What I changed:**
 
+I added 30 synthetic examples to the `reaction` label, increasing it from 45
+to 75 examples and the dataset from 200 to 230 rows. I did not change existing
+labels or manually place examples in the test set. The notebook split the
+expanded dataset at random, so some synthetic examples are in the test sets.
+The new rows are tagged as synthetic in the CSV notes; they are generated
+examples, not collected posts.
+
 **Which diagnosis pointed at it:**
+
+The `reaction` F1 scores were 0.000, 0.250, and 0.000 across the three seeds.
+In seed 42, all seven actual `reaction` posts were predicted as `fact-telling`.
+Adding reaction examples directly targets that weak label and its confusion
+with `fact-telling`. The agreement report's single `analysis`/`hot-take`
+disagreement is separate evidence about another boundary; it did not motivate
+this improvement.
 
 ### Run Log — After
 
 | Criterion | Target | Seed 42 | Seed 7 | Seed 2024 | Verdict |
 |---|---|---|---|---|---|
-| 1.  |  |  |  |  |  |
-| 2.  |  |  |  |  |  |
-| 3.  |  |  |  |  |  |
-| 4.  |  |  |  |  |  |
-| 5.  |  |  |  |  |  |
+| 1. Overall accuracy | At least 0.60 in each seed | 0.486 | 0.486 | 0.486 | MISSED |
+| 2. Macro F1 | At least 0.50 in each seed | 0.355 | 0.310 | 0.310 | MISSED |
+| 3. F1 for every label | At least 0.35 for every label in each seed | 0.000 (`hot-take`) | 0.000 (`analysis`, `hot-take`) | 0.000 (`analysis`, `hot-take`) | MISSED |
+| 4. Accuracy consistency | Spread no more than 0.10 | 0.486 | 0.486 | 0.486 (spread 0.000) | MET |
+| 5. Confidence gap | At least 0.10 in each seed | 0.636 | 0.545 | 0.091 | MISSED |
 
 **Did it help, and how do I know:**
 
-<!-- If it didn't, say so. Relabelling that didn't help is a genuinely
-     interesting result and earns full credit. -->
+<!-- Report what changed, and say plainly if the improvement did not help. -->
 
+On the recorded runs, the added reaction examples coincide with a clear
+increase in `reaction` F1: from 0.000/0.250/0.000 before to
+0.609/0.696/0.667 after. Accuracy rose from 0.400/0.367/0.333 to 0.486 in
+each seed, and macro F1 rose from 0.266/0.194/0.125 to 0.355/0.310/0.310.
+However, accuracy, macro F1, and per-label F1 still missed their targets, and
+the confidence-gap target was missed in seed 2024. This is suggestive, not a
+clean causal comparison: the test sets changed from 30 to 35 posts and contain
+2, 5, and 2 synthetic examples in seeds 42, 7, and 2024. Also, the original
+dataset has one duplicate post that landed in both training and test for seed
+7, creating a leakage risk. These results do not establish performance on newly
+collected real posts; the duplicate should be resolved and the run repeated
+before drawing a firm conclusion.
 
 
 ---
@@ -502,11 +532,25 @@ than merely appearing beside it.
 
 <!-- For each criterion still missed: what you'd do, and why you stopped. -->
 
+Accuracy (0.486 in all seeds) and macro F1 (0.310–0.355) remain below target.
+The per-label criterion is still missed because `analysis` F1 is 0.250/0.000/0.000
+and `hot-take` F1 is 0.000 in all three seeds. The confidence gap is only 0.091
+in seed 2024. The seed 7 train/test duplicate also needs to be removed before
+relying on the after-run metrics. The confusion matrices show the model still
+struggles with `analysis` and `hot-take`; I would next collect and manually
+review authentic examples for those boundaries, but stopped after this one
+improvement so the experiment would not mix multiple changes.
 
 
 **The gap between what I meant my labels to capture and what the model
 learned:**
 <!-- Two sentences. Your confusion matrix is the evidence. -->
+
+I distinguish evidence-based analysis from unsupported hot takes, personal
+reactions, and straightforward factual reporting. The after-run confusion
+matrices show `reaction` F1 improving, but `analysis` and `hot-take` remain
+frequently predicted as other labels, so the model has not reliably learned
+those distinctions from this small dataset.
 
 
 
